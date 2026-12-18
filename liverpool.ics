@@ -62,6 +62,15 @@ DESCRIPTION:FA Cup
 LOCATION:The City Ground\, Nottingham
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401945378@football-fixtures-calendar-sync
+DTSTAMP:20270112T200000Z
+DTSTART:20270112T200000Z
+DTEND:20270112T220000Z
+SUMMARY:⚽ Liverpool vs C Palace (time TBC)
+DESCRIPTION:Carabao Cup — kickoff time not yet confirmed
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401879166@football-fixtures-calendar-sync
 DTSTAMP:20270116T150000Z
 DTSTART:20270116T150000Z
@@ -105,6 +114,15 @@ DTEND:20270130T143000Z
 SUMMARY:⚽ Liverpool vs Everton
 DESCRIPTION:Premier League
 LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401945376@football-fixtures-calendar-sync
+DTSTAMP:20270202T200000Z
+DTSTART:20270202T200000Z
+DTEND:20270202T220000Z
+SUMMARY:⚽ C Palace vs Liverpool (time TBC)
+DESCRIPTION:Carabao Cup — kickoff time not yet confirmed
+LOCATION:Selhurst Park\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401878712@football-fixtures-calendar-sync
